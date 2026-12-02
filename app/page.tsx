@@ -65,7 +65,7 @@ export default function Home() {
                 <span className="text-gray-700">
                   <time dateTime="12:00">12:00 PM</time>
                   <span aria-hidden="true"> – </span>
-                  <time dateTime="20:00">8:00 PM</time>
+                  <time dateTime="19:00">7:00 PM</time>
                 </span>
               </li>
               <li className="flex items-center justify-between gap-4 border-b border-emerald-100 py-2.5 text-left text-base sm:text-lg">
@@ -73,7 +73,7 @@ export default function Home() {
                 <span className="text-gray-700">
                   <time dateTime="12:00">12:00 PM</time>
                   <span aria-hidden="true"> – </span>
-                  <time dateTime="20:00">8:00 PM</time>
+                  <time dateTime="19:00">7:00 PM</time>
                 </span>
               </li>
               <li className="flex items-center justify-between gap-4 border-b border-emerald-100 py-2.5 text-left text-base sm:text-lg">
